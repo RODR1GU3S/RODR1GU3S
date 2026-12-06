@@ -5,7 +5,7 @@
 
 ## Sobre mim
 
-Desenvolvo projetos próprios de software com foco em backend Java, e-commerce e sistemas comerciais, aplicando arquitetura em camadas, modelagem de domínio, persistência de dados, segurança e qualidade de software.
+Desenvolvvimento de software com foco em backend Java, e-commerce e sistemas comerciais, aplicando arquitetura em camadas, modelagem de domínio, persistência de dados, segurança e qualidade de software.
 
 Minha trajetória de mais de 20 anos em Contabilidade, Controladoria e Finanças contribui com visão de negócios, análise de requisitos, compreensão de regras de negócio e experiência com processos empresariais e sistemas ERP (SAP e TOTVS).
 
@@ -15,12 +15,12 @@ Busco oportunidades como Desenvolvedor Backend Java Júnior e projetos freelance
 
 ### [E-commerce — SDD](https://github.com/RODR1GU3S/e-commerce-sdd)
 
-Projeto próprio de portfólio de comércio eletrônico, evoluído a partir de uma base educacional da DevSuperior, com backend Java e frontend React/TypeScript.
+Projeto próprio de portfólio de comércio eletrônico, aplicando Backend Java & Spring Boot e Frontend React/TypeScript.
 
 - Catálogo de produtos, pesquisa, filtros, paginação e detalhes.
 - Carrinho de compras, autenticação, autorização, registro de pedidos e confirmação da compra.
 - APIs REST, persistência de dados e controle de acesso.
-- Desenvolvimento orientado a especificações (SDD), TDD, Harness Engineering e AI-Assisted Development; documentação técnica e contratos OpenAPI.
+- Desenvolvimento orientado a especificações (SDD), (TDD), (Harness Engineering) & AI; documentação técnica e contratos OpenAPI.
 - Testes unitários, de integração e End-to-End; automação com GitHub Actions.
 
 **Tecnologias:** Java 21, Spring Boot, JPA/Hibernate, SQL, H2, Spring Security, JWT, React, TypeScript, Vite, JUnit, Vitest e Playwright.
