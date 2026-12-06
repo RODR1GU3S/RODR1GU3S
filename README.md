@@ -1,195 +1,62 @@
 # Ronaldo Rodrigues
 
-**Desenvolvedor Backend Java | Spring Boot | APIs REST**
-
-Desenvolvimento backend com Java e ecossistema Spring, aplicando arquitetura em camadas, modelagem de domínio, persistência de dados, segurança e boas práticas na construção de APIs RESTful.
-
----
+**Desenvolvedor de Software | E-commerce & Sistemas Comerciais**  
+**Java | Spring Boot | APIs REST | SQL | CI/CD**
 
 ## Sobre mim
 
-Profissional em transição para desenvolvimento backend Java, com mais de 20 anos de experiência em ambiente corporativo, análise de dados, regras de negócio e utilização de sistemas integrados.
+Desenvolvo projetos próprios de software com foco em backend Java, e-commerce e sistemas comerciais, aplicando arquitetura em camadas, modelagem de domínio, persistência de dados, segurança e qualidade de software.
 
-Atualmente, desenvolvo projetos práticos com Java e Spring Boot, aplicando os conhecimentos adquiridos na formação **Java Spring Professional** para construir APIs RESTful organizadas, seguras e integradas a bancos de dados relacionais.
+Minha trajetória de mais de 20 anos em Contabilidade, Controladoria e Finanças contribui com visão de negócios, análise de requisitos, compreensão de regras de negócio e experiência com processos empresariais e sistemas ERP (SAP e TOTVS).
 
-Minha experiência anterior contribui principalmente com visão de negócio, capacidade analítica, organização, compreensão de processos e atenção à consistência das informações.
-
----
+Busco oportunidades como Desenvolvedor Backend Java Júnior e projetos freelancer de desenvolvimento de sistemas comerciais, aplicações web, APIs REST e software personalizado.
 
 ## Projetos em destaque
 
-### DSCommerce API
+### [E-commerce — SDD](https://github.com/RODR1GU3S/e-commerce-sdd)
 
-API RESTful de e-commerce desenvolvida com Java e Spring Boot para gerenciamento de produtos, categorias, usuários, pedidos e pagamentos.
+Projeto próprio de portfólio de comércio eletrônico, evoluído a partir de uma base educacional da DevSuperior, com backend Java e frontend React/TypeScript.
 
-Principais conceitos aplicados:
+- Catálogo de produtos, pesquisa, filtros, paginação e detalhes.
+- Carrinho de compras, autenticação, autorização, registro de pedidos e confirmação da compra.
+- APIs REST, persistência de dados e controle de acesso.
+- Desenvolvimento orientado a especificações (SDD), TDD, Harness Engineering e AI-Assisted Development; documentação técnica e contratos OpenAPI.
+- Testes unitários, de integração e End-to-End; automação com GitHub Actions.
 
-* Arquitetura em camadas
-* Modelagem de domínio
-* Relacionamentos entre entidades
-* DTOs
-* Paginação e filtros
-* Validação de dados
-* Tratamento de exceções
-* Spring Data JPA e Hibernate
-* Spring Security
-* OAuth2 e JWT
-* Controle de acesso por perfil de usuário
-* Bancos de dados H2 e PostgreSQL
+**Tecnologias:** Java 21, Spring Boot, JPA/Hibernate, SQL, H2, Spring Security, JWT, React, TypeScript, Vite, JUnit, Vitest e Playwright.
 
-[Consultar o projeto DSCommerce API](https://github.com/RODR1GU3S/dscommerce-api)
+**Resultados da jornada de compra:** 67 tarefas concluídas e [8 jobs de integração contínua aprovados](https://github.com/RODR1GU3S/e-commerce-sdd/actions/runs/47595182470), incluindo validação nos navegadores Chromium, Firefox e WebKit.
 
----
+[Explorar o código-fonte e a documentação](https://github.com/RODR1GU3S/e-commerce-sdd)
 
-### Spring Boot CRUD API
+### [DSCommerce API](https://github.com/RODR1GU3S/dscommerce-api)
 
-API RESTful para gerenciamento de clientes, implementando operações completas de cadastro, consulta, atualização e exclusão.
+API REST de e-commerce desenvolvida com Java e Spring Boot como projeto de formação, com modelagem de domínio de produtos, categorias, usuários, pedidos e pagamentos; persistência, paginação, validação e segurança.
 
-Principais conceitos aplicados:
+### [Spring Boot CRUD API](https://github.com/RODR1GU3S/spring-boot-crud-api)
 
-* Operações CRUD
-* Arquitetura em camadas
-* Padrão DTO
-* Bean Validation
-* Tratamento personalizado de exceções
-* Persistência com JPA/Hibernate
-* Integração com banco de dados
-* Testes de endpoints com Postman
+API REST para gerenciamento de clientes com operações CRUD, arquitetura em camadas, DTOs, Bean Validation, tratamento de exceções, JPA/Hibernate e testes de endpoints com Postman.
 
-[Consultar o projeto Spring Boot CRUD API](https://github.com/RODR1GU3S/spring-boot-crud-api)
+## Competências técnicas
 
----
+| Área | Tecnologias e práticas |
+| --- | --- |
+| Backend | Java, Spring Boot, Spring Framework, APIs REST, IoC/DI, arquitetura em camadas |
+| Fundamentos | POO, Collections, Generics, lambdas, Streams API, programação funcional |
+| Persistência | Spring Data JPA, Hibernate, ORM, SQL, JPQL, H2 e PostgreSQL (formação) |
+| Segurança | Spring Security, OAuth2, JWT, BCrypt, autenticação, autorização e controle de acesso |
+| Frontend | React, TypeScript, Vite e integração frontend/backend |
+| Qualidade | TDD, JUnit, Vitest, Playwright, testes unitários, integração e E2E, Clean Code, SOLID, DTOs, Bean Validation |
+| Engenharia de software | SDD, Harness Engineering, AI-Assisted Development, Spec Kit, OpenAI Codex, OpenAPI, documentação e rastreabilidade |
+| Versionamento e automação | Git, GitHub, Pull Requests, Maven, GitHub Actions e CI/CD (integração contínua e validação automatizada) |
+| Ferramentas | IntelliJ IDEA, Eclipse, Spring Tool Suite (STS), Postman |
 
-## Competências em desenvolvimento backend
+## Formação e desenvolvimento profissional
 
-### Java e fundamentos
-
-* Java
-* Programação Orientada a Objetos
-* Collections: List, Set e Map
-* Generics
-* Tratamento de exceções
-* Expressões lambda
-* Streams API
-* Programação funcional
-
-### Spring e desenvolvimento de APIs
-
-* Spring Boot
-* Spring Framework
-* Injeção de Dependência — IoC/DI
-* Spring Web
-* APIs RESTful
-* Operações CRUD
-* Arquitetura em camadas
-* Paginação e filtros
-* Perfis de ambiente
-
-### Persistência e banco de dados
-
-* Modelagem de domínio
-* JPA
-* Hibernate
-* Spring Data JPA
-* Mapeamento objeto-relacional — ORM
-* SQL
-* JPQL
-* PostgreSQL
-* H2
-
-### Segurança
-
-* Spring Security
-* Autenticação e autorização
-* OAuth2
-* JWT
-* Controle de acesso baseado em perfis
-* Proteção de endpoints
-
-### Qualidade e organização
-
-* DTOs
-* Bean Validation
-* Tratamento global de exceções
-* Separação de responsabilidades
-* Clean Code
-* Princípios SOLID
-* Organização de projetos em camadas
-
-### Ferramentas
-
-* Maven
-* Git
-* GitHub
-* Postman
-* IntelliJ IDEA
-* Eclipse
-* Spring Tool Suite — STS
-
----
-
-## Como aplico esses conhecimentos
-
-Nos projetos desenvolvidos, utilizo uma estrutura semelhante a:
-
-```text
-Cliente ou Postman
-        ↓
-Controller
-        ↓
-Service
-        ↓
-Repository
-        ↓
-JPA / Hibernate
-        ↓
-Banco de dados
-```
-
-Os controllers disponibilizam os endpoints HTTP, a camada de serviço concentra as regras de negócio e os repositories realizam o acesso aos dados.
-
-Os DTOs controlam quais informações entram e saem da API, enquanto o Bean Validation, o tratamento de exceções e os códigos de status HTTP tornam as respostas mais consistentes.
-
-Quando necessário, os endpoints são protegidos com Spring Security, OAuth2 e tokens JWT.
-
----
-
-## Formação técnica atual
-
-Estou aprofundando meus conhecimentos por meio da formação **Java Spring Professional**, com foco nas competências necessárias para desenvolver APIs RESTful completas utilizando Java e Spring Boot.
-
-Entre os principais conteúdos aplicados estão:
-
-* Componentes e injeção de dependência
-* Modelagem de domínio
-* JPA e Hibernate
-* Spring Data JPA
-* Arquitetura em camadas
-* CRUD
-* DTOs
-* Validação
-* Tratamento de exceções
-* Paginação
-* SQL e JPQL
-* Spring Security
-* OAuth2
-* JWT
-* Perfis de ambiente
-* PostgreSQL
-* Maven
-* Git e GitHub
-* Testes de endpoints com Postman
-
----
-
-## Objetivo profissional
-
-Atuar como **Desenvolvedor Backend Java**, contribuindo para a construção e evolução de APIs REST, implementação de regras de negócio, integração com bancos de dados e desenvolvimento de sistemas seguros, organizados e de fácil manutenção.
-
----
+A formação **Java Spring Professional** complementa a prática de desenvolvimento de APIs REST, modelagem de domínio, persistência, segurança e testes. Os projetos deste portfólio documentam a aplicação e a evolução desses conhecimentos.
 
 ## Contato
 
-* [LinkedIn](https://www.linkedin.com/in/ronaldo-rodr1gu3s)
-* [GitHub](https://github.com/RODR1GU3S)
-* [E-mail](mailto:ronaldo.r.silva.78@gmail.com)
+- [LinkedIn](https://www.linkedin.com/in/ronaldo-rodr1gu3s)
+- [GitHub](https://github.com/RODR1GU3S)
+- [E-mail](mailto:ronaldo.r.silva.78@gmail.com)
